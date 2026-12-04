@@ -28,14 +28,28 @@ const report = path.join(root, 'tests', 'reports', `${reportName}.json`);
 const lane = ['@must-fail', 'not @wip', line === '1.55.1' ? 'not @line-1-59' : 'not @line-1-55'].join(' and ');
 const features = fs.readdirSync(path.join(root, 'tests', 'must-fail')).filter((file) => file.endsWith('.feature')).map((file) => `tests/must-fail/${file}`);
 
+// Two runs: the scenarios against the search engine, and those tagged @unreachable against an address nothing answers
+// (a closed port), where every request fails before any answer: the failure a key would leak through, in Playwright's
+// call log of the request, if the pack let it.
+const unreachable = path.join(root, 'tests', 'reports', `${reportName}-unreachable.json`);
+const output = [];
+const started = Date.now();
 fs.rmSync(report, { force: true });
-spawnSync('npx', ['cucumber-js', '--config', 'cucumber.js'], {
-  cwd: root,
-  stdio: ['ignore', 'ignore', 'inherit'],
-  env: { ...process.env, FEATURES: features.join(','), CUCUMBER_TAGS: process.env.MUST_FAIL_TAGS || lane, REPORT_NAME: reportName, WEBSHIP_REPORT_DISABLE: '1', WEBSHIP_SCREENSHOT_ON_FAILED: 'false' },
-});
+fs.rmSync(unreachable, { force: true });
+for (const [tags, name, env] of [
+  [`${process.env.MUST_FAIL_TAGS || lane} and not @unreachable`, reportName, {}],
+  [`${lane} and @unreachable`, `${reportName}-unreachable`, { LAUNCH_URL: 'http://127.0.0.1:9' }],
+]) {
+  const run = spawnSync('npx', ['cucumber-js', '--config', 'cucumber.js'], {
+    cwd: root,
+    encoding: 'utf8',
+    stdio: ['ignore', 'pipe', 'pipe'],
+    env: { ...process.env, ...env, FEATURES: features.join(','), CUCUMBER_TAGS: tags, REPORT_NAME: name, WEBSHIP_SCREENSHOT_ON_FAILED: 'false' },
+  });
+  output.push(run.stdout || '', run.stderr || '');
+}
 
-if (!fs.existsSync(report)) {
+if (!fs.existsSync(report) || !fs.existsSync(unreachable)) {
   console.error('The must-fail run wrote no report: cucumber-js did not start.');
   process.exit(1);
 }
@@ -43,7 +57,7 @@ if (!fs.existsSync(report)) {
 const strip = (text) => String(text || '').replace(/\u001b\[[0-9;]*m/g, '');
 const problems = [];
 let count = 0;
-for (const feature of JSON.parse(fs.readFileSync(report, 'utf8'))) {
+for (const feature of [...JSON.parse(fs.readFileSync(report, 'utf8')), ...JSON.parse(fs.readFileSync(unreachable, 'utf8'))]) {
   for (const scenario of feature.elements || []) {
     count += 1;
     const where = `${feature.uri}:${scenario.line} "${scenario.name}"`;
@@ -62,8 +76,21 @@ for (const feature of JSON.parse(fs.readFileSync(report, 'utf8'))) {
 }
 
 if (!count) problems.push('No must-fail scenario ran.');
+
+// No key anywhere: not in a failure, not in the runs' output, not in a report (JSON or HTML) of these runs.
+const key = process.env.MEILISEARCH_MASTER_KEY || '';
+// (webship-js writes its HTML report of a run as tests/reports/cucumber_report.html: the one these runs wrote.)
+const reports = fs.readdirSync(path.join(root, 'tests', 'reports')).filter((f) => /\.(json|html)$/.test(f)
+  && (f.startsWith(reportName) || fs.statSync(path.join(root, 'tests', 'reports', f)).mtimeMs >= started));
+const texts = [...output.map((t, i) => [`the output of run ${Math.floor(i / 2) + 1}`, t]), ...reports.map((f) => [`tests/reports/${f}`, fs.readFileSync(path.join(root, 'tests', 'reports', f), 'utf8')])];
+for (const [where, text] of texts) {
+  if (key && text.includes(key)) problems.push(`${where} holds the master key.`);
+  if (/Bearer\s+\S/.test(text)) problems.push(`${where} holds an Authorization header ("Bearer …").`);
+}
+if (!reports.some((f) => f.endsWith('.html'))) problems.push('The must-fail runs wrote no HTML report to scan.');
 if (problems.length) {
   console.error(`\n${problems.length} problem(s) in ${count} must-fail scenario(s):\n  ${problems.join('\n  ')}`);
   process.exit(1);
 }
 console.log(`\n${count} must-fail scenarios on Meilisearch ${line}: each failed at its last step with the announced message and a hint.`);
+console.log(`No key and no "Bearer" in the runs' output or in ${reports.length} report(s): ${reports.join(', ')}.`);

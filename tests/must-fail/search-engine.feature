@@ -63,3 +63,10 @@ Feature: The search engine, asserted wrong
     When I choose the index "webship-books" in the search engine's dashboard
     And I search the search engine's dashboard for "lighthouse"
     Then the search engine's dashboard should show no results
+
+  # Run against an address nothing answers (tests/check-must-fail.js): the request fails before any answer, and its
+  # failure says so in one line, no key in it.
+  @unreachable
+  Scenario: A search engine that does not answer
+    Fails with: The search engine did not answer GET /indexes
+    When I send the search engine "GET /indexes" with the master key

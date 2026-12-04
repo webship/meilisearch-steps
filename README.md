@@ -86,8 +86,9 @@ authors and blurbs written for this pack).
 
 Three features, eight scenarios: indexes and searches (fifty books, found with a typo and highlighted; filtered, sorted
 and counted by facets; synonyms; an index deleted), the dashboard (searched, nothing found, no request outside the
-site), and keys and the server (no key, no data; a key that may only search one index; the line's version). Ten
-must-fail scenarios check that each assertion fails when it should, with its message and a hint.
+site), and keys and the server (no key, no data; a key that may only search one index; the line's version). Eleven
+must-fail scenarios check that each assertion fails when it should, with its message and a hint (one of them against an
+address nothing answers); the check then scans their output and reports for any key or "Bearer".
 
 ## Settings
 
@@ -138,6 +139,11 @@ must-fail scenarios check that each assertion fails when it should, with its mes
 The master key comes from the environment; a key a scenario makes lives in memory for that scenario and is deleted at
 its end. No step shows a key: failures and messages replace any key's value with `…`. The dashboard gets the master key
 in the page's memory (the dashboard keeps it there, not in the browser's storage), never typed in a step's words.
+
+A failed request is the one place a key could slip out: Playwright's error for a request that gets no answer carries
+the request's call log, its Authorization header among it. The pack catches every such error and rethrows its first
+line only, with any key replaced. The must-fail run proves it: a scenario sends a request to an address nothing answers,
+and the check scans every failure, the runs' output and their JSON and HTML reports for the key and for "Bearer".
 
 ## What a run leaves behind
 
