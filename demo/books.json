@@ -1,0 +1,502 @@
+[
+ {
+  "id": 1,
+  "title": "The Northern Archive",
+  "author": "Rafi Okafor",
+  "genre": "poetry",
+  "year": 1994,
+  "pages": 638,
+  "rating": 2.7,
+  "blurb": "Short poems about an archive at different hours, written to be read aloud."
+ },
+ {
+  "id": 2,
+  "title": "The Second Harbour",
+  "author": "Mara Lindqvist",
+  "genre": "history",
+  "year": 2017,
+  "pages": 518,
+  "rating": 2.7,
+  "blurb": "How one harbour changed a coast over two hundred years, told through the people who worked it."
+ },
+ {
+  "id": 3,
+  "title": "The Silver Market",
+  "author": "Mara Silva",
+  "genre": "poetry",
+  "year": 1997,
+  "pages": 318,
+  "rating": 4.1,
+  "blurb": "Short poems about a market at different hours, written to be read aloud."
+ },
+ {
+  "id": 4,
+  "title": "The Second Bridge",
+  "author": "Mara Moreau",
+  "genre": "poetry",
+  "year": 1992,
+  "pages": 226,
+  "rating": 3.2,
+  "blurb": "Short poems about a bridge at different hours, written to be read aloud."
+ },
+ {
+  "id": 5,
+  "title": "The Hidden Market",
+  "author": "Hana Tanaka",
+  "genre": "science",
+  "year": 2025,
+  "pages": 275,
+  "rating": 2.8,
+  "blurb": "A plain-spoken walk through how a market works, with small experiments a reader can try at home."
+ },
+ {
+  "id": 6,
+  "title": "The Second Workshop",
+  "author": "Osric Lindqvist",
+  "genre": "history",
+  "year": 2025,
+  "pages": 154,
+  "rating": 3.9,
+  "blurb": "How one workshop changed a coast over two hundred years, told through the people who worked it."
+ },
+ {
+  "id": 7,
+  "title": "The Second Lighthouse",
+  "author": "Rafi Nakamura",
+  "genre": "gardening",
+  "year": 2017,
+  "pages": 411,
+  "rating": 3.7,
+  "blurb": "Plain advice for a small lighthouse garden: soil, seasons and what to plant when nothing grows."
+ },
+ {
+  "id": 8,
+  "title": "The Open Library",
+  "author": "Yara Moreau",
+  "genre": "fantasy",
+  "year": 2001,
+  "pages": 339,
+  "rating": 2.7,
+  "blurb": "In a city built around a library, an apprentice learns that every door remembers who opened it."
+ },
+ {
+  "id": 9,
+  "title": "The Patient Market",
+  "author": "Osric Kowal",
+  "genre": "gardening",
+  "year": 2018,
+  "pages": 384,
+  "rating": 4.0,
+  "blurb": "Plain advice for a small market garden: soil, seasons and what to plant when nothing grows."
+ },
+ {
+  "id": 10,
+  "title": "The Silver Orchard",
+  "author": "Leena Quinn",
+  "genre": "poetry",
+  "year": 1999,
+  "pages": 590,
+  "rating": 3.6,
+  "blurb": "Short poems about an orchard at different hours, written to be read aloud."
+ },
+ {
+  "id": 11,
+  "title": "The Winter Orchard",
+  "author": "Osric Kowal",
+  "genre": "fantasy",
+  "year": 2012,
+  "pages": 598,
+  "rating": 3.9,
+  "blurb": "In a city built around an orchard, an apprentice learns that every door remembers who opened it."
+ },
+ {
+  "id": 12,
+  "title": "The Glass Orchard",
+  "author": "Yara Brandt",
+  "genre": "science",
+  "year": 1994,
+  "pages": 152,
+  "rating": 4.3,
+  "blurb": "A plain-spoken walk through how an orchard works, with small experiments a reader can try at home."
+ },
+ {
+  "id": 13,
+  "title": "The Patient Workshop",
+  "author": "Yara Kowal",
+  "genre": "gardening",
+  "year": 2014,
+  "pages": 445,
+  "rating": 2.6,
+  "blurb": "Plain advice for a small workshop garden: soil, seasons and what to plant when nothing grows."
+ },
+ {
+  "id": 14,
+  "title": "The Glass Engine",
+  "author": "Hana Lindqvist",
+  "genre": "cooking",
+  "year": 2021,
+  "pages": 150,
+  "rating": 3.0,
+  "blurb": "Recipes gathered around an engine: slow breakfasts, quick suppers and the bread that ties them together."
+ },
+ {
+  "id": 15,
+  "title": "The Patient Archive",
+  "author": "Nadia Azevedo",
+  "genre": "history",
+  "year": 2021,
+  "pages": 172,
+  "rating": 2.9,
+  "blurb": "How one archive changed a coast over two hundred years, told through the people who worked it."
+ },
+ {
+  "id": 16,
+  "title": "The Paper Market",
+  "author": "Leena Azevedo",
+  "genre": "travel",
+  "year": 2025,
+  "pages": 375,
+  "rating": 4.3,
+  "blurb": "Notes from a year of walking from one market to the next, with maps drawn by hand."
+ },
+ {
+  "id": 17,
+  "title": "The Northern Workshop",
+  "author": "Tomas Haddad",
+  "genre": "poetry",
+  "year": 1995,
+  "pages": 270,
+  "rating": 2.9,
+  "blurb": "Short poems about a workshop at different hours, written to be read aloud."
+ },
+ {
+  "id": 18,
+  "title": "The Winter Lighthouse",
+  "author": "Felix Silva",
+  "genre": "mystery",
+  "year": 2001,
+  "pages": 359,
+  "rating": 3.2,
+  "blurb": "A keeper of lighthouse finds a letter that should not exist and follows it through a town that would rather forget."
+ },
+ {
+  "id": 19,
+  "title": "The Hidden River",
+  "author": "Hana Silva",
+  "genre": "fantasy",
+  "year": 2010,
+  "pages": 218,
+  "rating": 4.2,
+  "blurb": "In a city built around a river, an apprentice learns that every door remembers who opened it."
+ },
+ {
+  "id": 20,
+  "title": "The Restless Bridge",
+  "author": "Felix Farouk",
+  "genre": "mystery",
+  "year": 2025,
+  "pages": 491,
+  "rating": 3.5,
+  "blurb": "A keeper of bridge finds a letter that should not exist and follows it through a town that would rather forget."
+ },
+ {
+  "id": 21,
+  "title": "The Paper Orchard",
+  "author": "Rafi Azevedo",
+  "genre": "gardening",
+  "year": 1993,
+  "pages": 285,
+  "rating": 2.7,
+  "blurb": "Plain advice for a small orchard garden: soil, seasons and what to plant when nothing grows."
+ },
+ {
+  "id": 22,
+  "title": "The Burning Library",
+  "author": "Idris Quinn",
+  "genre": "cooking",
+  "year": 1993,
+  "pages": 194,
+  "rating": 2.5,
+  "blurb": "Recipes gathered around a library: slow breakfasts, quick suppers and the bread that ties them together."
+ },
+ {
+  "id": 23,
+  "title": "The Silver Engine",
+  "author": "Idris Moreau",
+  "genre": "mystery",
+  "year": 2014,
+  "pages": 242,
+  "rating": 4.1,
+  "blurb": "A keeper of engine finds a letter that should not exist and follows it through a town that would rather forget."
+ },
+ {
+  "id": 24,
+  "title": "The Northern Bridge",
+  "author": "Felix Lindqvist",
+  "genre": "fantasy",
+  "year": 1997,
+  "pages": 589,
+  "rating": 5.0,
+  "blurb": "In a city built around a bridge, an apprentice learns that every door remembers who opened it."
+ },
+ {
+  "id": 25,
+  "title": "The Glass Library",
+  "author": "Yara Lindqvist",
+  "genre": "gardening",
+  "year": 1999,
+  "pages": 194,
+  "rating": 4.4,
+  "blurb": "Plain advice for a small library garden: soil, seasons and what to plant when nothing grows."
+ },
+ {
+  "id": 26,
+  "title": "The Lantern Garden",
+  "author": "Ines Haddad",
+  "genre": "gardening",
+  "year": 2023,
+  "pages": 113,
+  "rating": 3.0,
+  "blurb": "Plain advice for a small garden garden: soil, seasons and what to plant when nothing grows."
+ },
+ {
+  "id": 27,
+  "title": "The Restless Engine",
+  "author": "Ines Nakamura",
+  "genre": "cooking",
+  "year": 1991,
+  "pages": 630,
+  "rating": 3.2,
+  "blurb": "Recipes gathered around an engine: slow breakfasts, quick suppers and the bread that ties them together."
+ },
+ {
+  "id": 28,
+  "title": "The Winter Mountain",
+  "author": "Ines Tanaka",
+  "genre": "science",
+  "year": 2023,
+  "pages": 465,
+  "rating": 4.8,
+  "blurb": "A plain-spoken walk through how a mountain works, with small experiments a reader can try at home."
+ },
+ {
+  "id": 29,
+  "title": "The Northern Kitchen",
+  "author": "Sami Nakamura",
+  "genre": "history",
+  "year": 2022,
+  "pages": 427,
+  "rating": 4.1,
+  "blurb": "How one kitchen changed a coast over two hundred years, told through the people who worked it."
+ },
+ {
+  "id": 30,
+  "title": "The Second Kitchen",
+  "author": "Tomas Azevedo",
+  "genre": "history",
+  "year": 2004,
+  "pages": 294,
+  "rating": 3.8,
+  "blurb": "How one kitchen changed a coast over two hundred years, told through the people who worked it."
+ },
+ {
+  "id": 31,
+  "title": "The Northern Atlas",
+  "author": "Mara Tanaka",
+  "genre": "mystery",
+  "year": 2020,
+  "pages": 355,
+  "rating": 3.0,
+  "blurb": "A keeper of atlas finds a letter that should not exist and follows it through a town that would rather forget."
+ },
+ {
+  "id": 32,
+  "title": "The Second Engine",
+  "author": "Ines Quinn",
+  "genre": "gardening",
+  "year": 2013,
+  "pages": 172,
+  "rating": 3.1,
+  "blurb": "Plain advice for a small engine garden: soil, seasons and what to plant when nothing grows."
+ },
+ {
+  "id": 33,
+  "title": "The Burning Engine",
+  "author": "Felix Silva",
+  "genre": "history",
+  "year": 1990,
+  "pages": 580,
+  "rating": 4.8,
+  "blurb": "How one engine changed a coast over two hundred years, told through the people who worked it."
+ },
+ {
+  "id": 34,
+  "title": "The Folded Workshop",
+  "author": "Nadia Kowal",
+  "genre": "science",
+  "year": 2002,
+  "pages": 579,
+  "rating": 4.7,
+  "blurb": "A plain-spoken walk through how a workshop works, with small experiments a reader can try at home."
+ },
+ {
+  "id": 35,
+  "title": "The Paper Kitchen",
+  "author": "Idris Kowal",
+  "genre": "fantasy",
+  "year": 2015,
+  "pages": 564,
+  "rating": 3.5,
+  "blurb": "In a city built around a kitchen, an apprentice learns that every door remembers who opened it."
+ },
+ {
+  "id": 36,
+  "title": "The Silver Atlas",
+  "author": "Leena Haddad",
+  "genre": "cooking",
+  "year": 1991,
+  "pages": 244,
+  "rating": 4.0,
+  "blurb": "Recipes gathered around an atlas: slow breakfasts, quick suppers and the bread that ties them together."
+ },
+ {
+  "id": 37,
+  "title": "The Glass Kitchen",
+  "author": "Hana Silva",
+  "genre": "cooking",
+  "year": 2020,
+  "pages": 448,
+  "rating": 2.9,
+  "blurb": "Recipes gathered around a kitchen: slow breakfasts, quick suppers and the bread that ties them together."
+ },
+ {
+  "id": 38,
+  "title": "The Restless Archive",
+  "author": "Mara Kowal",
+  "genre": "mystery",
+  "year": 1996,
+  "pages": 629,
+  "rating": 4.4,
+  "blurb": "A keeper of archive finds a letter that should not exist and follows it through a town that would rather forget."
+ },
+ {
+  "id": 39,
+  "title": "The Folded Lighthouse",
+  "author": "Mara Tanaka",
+  "genre": "history",
+  "year": 2003,
+  "pages": 389,
+  "rating": 3.8,
+  "blurb": "How one lighthouse changed a coast over two hundred years, told through the people who worked it."
+ },
+ {
+  "id": 40,
+  "title": "The Copper Bridge",
+  "author": "Yara Nakamura",
+  "genre": "fantasy",
+  "year": 2016,
+  "pages": 224,
+  "rating": 2.7,
+  "blurb": "In a city built around a bridge, an apprentice learns that every door remembers who opened it."
+ },
+ {
+  "id": 41,
+  "title": "The Lantern Engine",
+  "author": "Rafi Silva",
+  "genre": "gardening",
+  "year": 2023,
+  "pages": 520,
+  "rating": 4.6,
+  "blurb": "Plain advice for a small engine garden: soil, seasons and what to plant when nothing grows."
+ },
+ {
+  "id": 42,
+  "title": "The Open Market",
+  "author": "Sami Haddad",
+  "genre": "cooking",
+  "year": 2023,
+  "pages": 612,
+  "rating": 2.5,
+  "blurb": "Recipes gathered around a market: slow breakfasts, quick suppers and the bread that ties them together."
+ },
+ {
+  "id": 43,
+  "title": "The Hidden Bridge",
+  "author": "Leena Haddad",
+  "genre": "mystery",
+  "year": 1999,
+  "pages": 574,
+  "rating": 4.0,
+  "blurb": "A keeper of bridge finds a letter that should not exist and follows it through a town that would rather forget."
+ },
+ {
+  "id": 44,
+  "title": "The Quiet Engine",
+  "author": "Idris Nakamura",
+  "genre": "gardening",
+  "year": 1993,
+  "pages": 344,
+  "rating": 3.0,
+  "blurb": "Plain advice for a small engine garden: soil, seasons and what to plant when nothing grows."
+ },
+ {
+  "id": 45,
+  "title": "The Quiet Kitchen",
+  "author": "Sami Brandt",
+  "genre": "science",
+  "year": 2025,
+  "pages": 118,
+  "rating": 4.4,
+  "blurb": "A plain-spoken walk through how a kitchen works, with small experiments a reader can try at home."
+ },
+ {
+  "id": 46,
+  "title": "The Open Orchard",
+  "author": "Osric Silva",
+  "genre": "gardening",
+  "year": 2022,
+  "pages": 614,
+  "rating": 3.0,
+  "blurb": "Plain advice for a small orchard garden: soil, seasons and what to plant when nothing grows."
+ },
+ {
+  "id": 47,
+  "title": "The Patient Library",
+  "author": "Sami Moreau",
+  "genre": "gardening",
+  "year": 2023,
+  "pages": 355,
+  "rating": 4.8,
+  "blurb": "Plain advice for a small library garden: soil, seasons and what to plant when nothing grows."
+ },
+ {
+  "id": 48,
+  "title": "The Open Lighthouse",
+  "author": "Leena Azevedo",
+  "genre": "gardening",
+  "year": 1997,
+  "pages": 491,
+  "rating": 3.6,
+  "blurb": "Plain advice for a small lighthouse garden: soil, seasons and what to plant when nothing grows."
+ },
+ {
+  "id": 49,
+  "title": "The Silver Workshop",
+  "author": "Nadia Lindqvist",
+  "genre": "history",
+  "year": 2003,
+  "pages": 400,
+  "rating": 4.5,
+  "blurb": "How one workshop changed a coast over two hundred years, told through the people who worked it."
+ },
+ {
+  "id": 50,
+  "title": "The Open Kitchen",
+  "author": "Ines Farouk",
+  "genre": "cooking",
+  "year": 2013,
+  "pages": 236,
+  "rating": 3.1,
+  "blurb": "Recipes gathered around a kitchen: slow breakfasts, quick suppers and the bread that ties them together."
+ }
+]
