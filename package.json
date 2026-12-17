@@ -1,6 +1,6 @@
 {
   "name": "@webship-js/meilisearch-steps",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "description": "Cucumber step definitions for the Meilisearch search engine, a plugin for webship-js (Playwright and Cucumber): steps that make indexes from JSON documents and wait for their tasks, set their filterable, sortable and searchable attributes and synonyms, search through the REST API (hits, filters, sort, facets, highlighting), search in the engine's own dashboard, make keys with limited rights and read their refusals, and check the server's health and version, every key kept out of messages and failures.",
   "main": "tests/step-definitions/meilisearch-support.js",
   "files": [

@@ -1,5 +1,9 @@
 # meilisearch-steps
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship-js/meilisearch-steps) · [GitHub](https://github.com/webship/meilisearch-steps) · [Issues](https://github.com/webship/meilisearch-steps/issues) · [Releases](https://github.com/webship/meilisearch-steps/releases) · [Docs](https://webship.co/docs/webship-js/2.0.x/meilisearch-step-definitions) · [Webship-js](https://webship.co/docs/webship-js/2.0.x)
+<!-- links:end -->
+
 <p align="center"><img src="https://raw.githubusercontent.com/webship/meilisearch-steps/2.0.x/assets/logo.svg" alt="Meilisearch logo" width="96"></p>
 
 Cucumber step definitions for the Meilisearch search engine, for [webship-js](https://webship.co/docs/webship-js/2.0.x),
@@ -32,7 +36,7 @@ of "demo/books.json"` and `Then the search engine should answer 403 "invalid_api
 ## Install
 
 ```bash
-npm install --save-dev @webship-js/meilisearch-steps
+npm install --save-dev webship-js @webship-js/meilisearch-steps
 ```
 
 List its step definitions in `cucumber.js`, after webship-js's own, and give it the master key from the environment:
@@ -50,6 +54,8 @@ worldParameters: {
   },
 },
 ```
+
+In the [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x) (container-based, DDEV by default), the [`@webship.co/workspace-meilisearch`](https://webship.co/docs/webship-workspace/1.0.x/plugins/meilisearch) plugin builds a site and wires this pack into its tests: see [its Install section](https://github.com/webship/workspace-meilisearch#install).
 
 ## Quick start
 
@@ -89,6 +95,10 @@ and counted by facets; synonyms; an index deleted), the dashboard (searched, not
 site), and keys and the server (no key, no data; a key that may only search one index; the line's version). Eleven
 must-fail scenarios check that each assertion fails when it should, with its message and a hint (one of them against an
 address nothing answers); the check then scans their output and reports for any key or "Bearer".
+
+## Users and roles
+
+None: the sites this covers have no sign-in, so no account is needed.
 
 ## Settings
 
